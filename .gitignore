@@ -1,0 +1,22 @@
+# Runtime state — never commit
+state.json
+queue.jsonl
+history.jsonl
+heartbeat.json
+poller.log
+media/
+status-done/
+transcripts/
+allowlist.json
+config.json
+routing.json
+# Models and environments
+models/
+*-venv/
+venv/
+__pycache__/
+*.pyc
+*.onnx
+*.tzf
+*.ogg
+*.wav

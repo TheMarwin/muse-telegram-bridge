@@ -1,0 +1,6 @@
+id: "custom.telegram"
+title: "Telegram"
+description: "Private Telegram bot bridge: chat with your Muse via Telegram, with photo, voice and image support."
+include_in_prompt: true
+require_auth: true
+aliases: ["Telegram bot", "پل تلگرام"]
